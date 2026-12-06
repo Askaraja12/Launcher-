@@ -1,0 +1,6 @@
+{
+  "name": "AC Launcher",
+  "description": "Launcher native Android untuk Assetto Corsa melalui PC Streaming (Moonlight, Steam Link, Wake-on-LAN) dan Container Winlator/Box64 dengan Telemetry UDP & Setir Gyro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

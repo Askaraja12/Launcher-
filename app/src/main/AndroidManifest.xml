@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <queries>
+        <!-- PC Game Streaming Clients -->
+        <package android:name="com.limelight" />
+        <package android:name="com.limelight.noir" />
+        <package android:name="com.valvesoftware.steamlink" />
+        <package android:name="com.valvesoftware.android.steam.community" />
+        <package android:name="tv.parsec.client" />
+        <package android:name="com.nvidia.geforcenow" />
+
+        <!-- On-device Windows Container / Wine / Box64 Launchers -->
+        <package android:name="com.winlator" />
+        <package android:name="com.winlator.debug" />
+        <package android:name="com.winlator.frost" />
+        <package android:name="com.winlator.cmod" />
+        <package android:name="app.winlator" />
+        <package android:name="com.micewine.app" />
+        <package android:name="com.horizon.emu" />
+        <package android:name="com.termux" />
+        <package android:name="com.xiaoji.egggame" />
+
+        <!-- Deep Links for Steam & Content Manager -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="steam" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="acmanager" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

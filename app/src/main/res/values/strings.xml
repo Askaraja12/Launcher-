@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AC Launcher</string>
+    <string name="nav_paddock">Paddock</string>
+    <string name="nav_garage">Profil</string>
+    <string name="nav_telemetry">Telemetri</string>
+    <string name="nav_wheel">Setir Gyro</string>
+    <string name="hero_subtitle">Assetto Corsa Android Bridge</string>
+    <string name="hero_title">Siap Meluncur ke Sirkuit</string>
+    <string name="launch_now">Luncurkan Sesi</string>
+    <string name="status_checking">Memeriksa bridge &amp; perangkat...</string>
+</resources>
